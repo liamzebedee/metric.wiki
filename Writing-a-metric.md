@@ -5,7 +5,7 @@ A metric is a function written in JavaScript (the programming language used on w
  - `Records.find(path).since('2 days ago').get()`
 
 ### Finding Metrics
- - `Metrics.find('/Path/To/Metric/', 'Metric name')
+ - `Metrics.find('/Path/To/Metric/', 'Metric name')`
 
 ### Statistics and manipulation
 Gauss ([API](https://github.com/wayoutmind/gauss#api)) is a library enabling you to manipulate records and do statistics on them with ease. It has two helper types you can use:
